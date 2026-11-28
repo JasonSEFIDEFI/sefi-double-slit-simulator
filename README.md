@@ -1,5 +1,10 @@
 # SEFI Double-Slit Waveform & Observed Electron Simulator
 
+**SEFI Research — Scientific Engineering and Field Integration**
+
+Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+
+
 This interactive software illustrates a proposed SEFI/DEFI interpretation of the double-slit experiment. Its collapse-threshold rule is an illustrative model. For the newer educational simulator with explicit physics assumptions, see the [Interactive Double Slit Explorer](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/SEFI-PY%20Evolution/sim/double_slit_explorer).  
 The interference field is rendered as a continuous SEFI geometry; the observed electron is a localized DEFI entity that samples and distorts the field at its position.
 
