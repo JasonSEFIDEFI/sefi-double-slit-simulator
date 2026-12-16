@@ -1,29 +1,23 @@
-> **Start here — SEFI research programme:** [Purpose, research map, evidence and publication status](https://github.com/JasonSEFIDEFI/Research/blob/main/RESEARCH_PROGRAMME.md). This repository is one part of the wider independent programme; its specific claims and limitations are documented below.
+# SEFI Double Slit Simulator | Early visualization
 
-> **Current research — December 2026:** [Geometry-dependent quantum recovery: start here](https://github.com/JasonSEFIDEFI/Research/blob/main/QUANTUM-RECOVERY.md). Includes exact results, frozen computational evidence and Windows/Linux/macOS reproduction instructions. Working research, not peer-reviewed or institutionally endorsed.
+**Historical React prototype · Illustrative, not a validated measurement model**
 
-# SEFI Double-Slit Waveform & Observed Electron Simulator
+This early component-based visualization explores a proposed SEFI/DEFI interpretation of the double-slit experiment. Its adjustable waveform, localized entity and collapse-threshold rules are illustrative. They do not derive the quantum measurement process.
 
-## Research context — December 2026
+<p align="center"><img src="https://raw.githubusercontent.com/JasonSEFIDEFI/Publishing-V-Drive-Content/9e351ddda4c42a418240174383727a07cae683bf/books/Book%201%20Basic%20SEFI/12-11-2026%20Basic%20SEFI/Basic%20SEFI%20Images/Observation%20as%20Geometric%20Mapping.png" alt="Conceptual illustration of observation as mapping" width="620"></p>
 
-Early illustrative interference model; current work investigates exact Hamiltonian compatibility, not a validated collapse mechanism.
+*Original interpretation illustration, not experimental double-slit data.*
 
-[Current mathematical roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY/pull/14) · [Published foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md)
+## Recommended successor
 
+[**Interactive Double Slit Explorer →**](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/SEFI-PY%20Evolution/sim/double_slit_explorer)  
+A newer educational application with a standard quantum reference distribution, documented assumptions and separate interpretive animations.
 
-**SEFI Research — Scientific Engineering and Field Integration**
+## Historical source
 
-Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+[apppage.jsx](apppage.jsx) · [DoubleSlitSimulator.jsx](DoubleSlitSimulator.jsx) · [SEFI_DoubleSlitEngine.js](SEFI_DoubleSlitEngine.js) · [ControlSlider.jsx](ControlSlider.jsx) · [package.json](package.json)
 
+The current checkout contains components and dependencies, but lacks a complete Next.js app or pages structure. The historic standalone launch instructions are not verified; follow the successor's guide for an educational demo.
 
-This interactive software illustrates a proposed SEFI/DEFI interpretation of the double-slit experiment. Its collapse-threshold rule is an illustrative model. For the newer educational simulator with explicit physics assumptions, see the [Interactive Double Slit Explorer](https://github.com/JasonSEFIDEFI/SEFI-PY/tree/main/SEFI-PY%20Evolution/sim/double_slit_explorer).  
-The interference field is rendered as a continuous SEFI geometry; the observed electron is a localized DEFI entity that samples and distorts the field at its position.
-
-As the electron moves across the screen, it interacts with the interference pattern, building geometric tension. When tension crosses a collapse threshold, the field snaps into a new configuration, giving a geometric, non-symbolic view of observation in the double-slit context.
-
-## Run
-
-```sh
-npm install
-npm run dev
-```
+---
+[Previous README (preserved in Git history)](https://github.com/JasonSEFIDEFI/sefi-double-slit-simulator/blob/1a329ce9316f2e71ed2e5802308815d661de84bc/README.md). · [Research programme](https://github.com/JasonSEFIDEFI/Research)
